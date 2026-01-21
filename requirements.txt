@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+supabase
+resend
+pydantic
+python-dotenv
